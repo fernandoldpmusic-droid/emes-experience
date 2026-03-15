@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>EMES Experience</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>EMES Experience</h1>
+<p>Avalie sua experiência e ganhe um desconto</p>
+
+<div id="cadastro">
+
+<h2>Cadastro</h2>
+
+<input id="nome" placeholder="Seu nome">
+
+<br><br>
+
+<input id="telefone" placeholder="Seu telefone">
+
+<br><br>
+
+<button onclick="continuar()">Continuar</button>
+
+</div>
+
+
+<div id="sistema" style="display:none;">
+
+<h2>Avaliação da Loja</h2>
+
+<select id="avaliacao">
+<option>⭐</option>
+<option>⭐⭐</option>
+<option>⭐⭐⭐</option>
+<option>⭐⭐⭐⭐</option>
+<option>⭐⭐⭐⭐⭐</option>
+</select>
+
+<h2>Seu estilo</h2>
+
+<select id="estilo">
+<option>Casual</option>
+<option>Esportivo</option>
+<option>Urbano</option>
+<option>Social</option>
+</select>
+
+<h2>Roleta de Desconto</h2>
+
+<div class="roleta">
+<div id="wheel"></div>
+</div>
+
+<button onclick="girarRoleta()">Girar</button>
+
+<p id="resultado"></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
